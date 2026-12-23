@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-23T21:09:14.606612Z",
-  "nextSyncAt": "2026-12-23T21:29:14.606612Z",
+  "fetchedAt": "2026-12-23T21:29:16.953704Z",
+  "nextSyncAt": "2026-12-23T21:49:16.953704Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -120,11 +120,11 @@
       "coordenadoria": "Norte",
       "distrito": "Santana",
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "23/12/2026 15:37",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "23/12/2026 18:28",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "disponivel"
     },
     {
       "id": "oeste__lapa__sae-ist-aids-lapa-paulo-cesar-bonfim",
