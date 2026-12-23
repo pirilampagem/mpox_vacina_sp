@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-23T20:09:07.734778Z",
-  "nextSyncAt": "2026-12-23T20:29:07.734778Z",
+  "fetchedAt": "2026-12-23T20:29:10.245052Z",
+  "nextSyncAt": "2026-12-23T20:49:10.245052Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -200,7 +200,7 @@
       "endereco": "RUA DOS COMERCIARIOS, 236",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "23/12/2026 13:38",
+      "lastInfo": "23/12/2026 17:17",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
