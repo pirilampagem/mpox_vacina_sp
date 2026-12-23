@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-23T21:29:16.953704Z",
-  "nextSyncAt": "2026-12-23T21:49:16.953704Z",
+  "fetchedAt": "2026-12-23T21:49:19.128596Z",
+  "nextSyncAt": "2026-12-23T22:09:19.128596Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -55,9 +55,9 @@
       "coordenadoria": "Leste",
       "distrito": "Ponte Rasa",
       "endereco": "R. PEIXOTO, 100 - PONTE RASA - CEP 03627010 - Tel: 5237-8933 / 5237-8939",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "23/12/2026 16:02",
+      "indiceFilaKey": "sem_fila",
+      "indiceFilaLabel": "Sem fila",
+      "lastInfo": "23/12/2026 18:41",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -200,7 +200,7 @@
       "endereco": "RUA DOS COMERCIARIOS, 236",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "23/12/2026 17:17",
+      "lastInfo": "23/12/2026 18:48",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
