@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-23T20:49:12.271257Z",
-  "nextSyncAt": "2026-12-23T21:09:12.271257Z",
+  "fetchedAt": "2026-12-23T21:09:14.606612Z",
+  "nextSyncAt": "2026-12-23T21:29:14.606612Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -68,9 +68,9 @@
       "coordenadoria": "Leste",
       "distrito": "São Mateus",
       "endereco": "AV. MATEO BEI, 838 - SÃO MATEUS - CEP 03943000 - Tel: (11)5237-8915",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "23/12/2026 13:40",
+      "indiceFilaKey": "sem_fila",
+      "indiceFilaLabel": "Sem fila",
+      "lastInfo": "23/12/2026 18:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
