@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-23T20:29:10.245052Z",
-  "nextSyncAt": "2026-12-23T20:49:10.245052Z",
+  "fetchedAt": "2026-12-23T20:49:12.271257Z",
+  "nextSyncAt": "2026-12-23T21:09:12.271257Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -174,7 +174,7 @@
       "endereco": "RUA CRISTINA VASCONCELOS CECCATO, 109 - CIDADE DUTRA",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "23/12/2026 11:53",
+      "lastInfo": "23/12/2026 17:46",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
