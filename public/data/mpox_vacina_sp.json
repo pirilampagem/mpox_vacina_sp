@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-25T21:54:55.737804Z",
-  "nextSyncAt": "2026-12-25T22:14:55.737804Z",
+  "fetchedAt": "2026-12-25T22:14:57.851567Z",
+  "nextSyncAt": "2026-12-25T22:34:57.851567Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -18,7 +18,7 @@
       "endereco": "Alameda Cleveland, 374",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -31,7 +31,7 @@
       "endereco": "R. MEDIO IGUACU, 86 - CIDADE LIDER - CEP 08285130 - Tel: 2748-0255 / 5237-8892",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -44,7 +44,7 @@
       "endereco": "Praça Nossa Sra. da Penha, 55 - Penha de França - CEP: 03632-010 - Tel: 2097-6826",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -57,7 +57,7 @@
       "endereco": "R. PEIXOTO, 100 - PONTE RASA - CEP 03627010 - Tel: 5237-8933 / 5237-8939",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -70,7 +70,7 @@
       "endereco": "AV. MATEO BEI, 838 - SÃO MATEUS - CEP 03943000 - Tel: (11)5237-8915",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -83,7 +83,7 @@
       "endereco": "AV. ARQUITETO VILA NOVAS ARTIGAS, Nº 515 - CEP:03928-240 - Tel: 5237-5990",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -96,7 +96,7 @@
       "endereco": "Rua Itamumbuca, 28 - Parque da Vila Prudente",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -109,7 +109,7 @@
       "endereco": "AVENIDA ITABERABA N.° 1377, FREGUESIA DO Ó. SÃO PAULO, SP -  Tel: 3975-9473",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel"
     },
@@ -122,7 +122,7 @@
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel"
     },
@@ -135,7 +135,7 @@
       "endereco": "R. Tomé de Souza, 30 - Lapa    Tel: 5237-5678",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -148,7 +148,7 @@
       "endereco": "R. BERNARDO GUERTZENSTEIN, 45 - RIO PEQUENO - CEP: 05381-020 - Tel: (11) 5239-0225",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -161,7 +161,7 @@
       "endereco": "RUA VITORIO EMANUELE ROSSI, 97 - JARDIM BOM REFUGIO",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -174,7 +174,7 @@
       "endereco": "RUA CRISTINA VASCONCELOS CECCATO, 109 - CIDADE DUTRA",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -187,7 +187,7 @@
       "endereco": "Rua Gonçalves ledo,606 Telefone:  5237-8860",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -200,7 +200,7 @@
       "endereco": "RUA DOS COMERCIARIOS, 236",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -213,7 +213,7 @@
       "endereco": "RUA DEOCLECIANO OLIVEIRA FILHO, 632 - PARQUE SANTO ANTONIO - Tel. 5108-7326",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -226,7 +226,7 @@
       "endereco": "RUA PADRE JOSÉ DE ANCHIETA, 640 - SANTO AMARO - CEP: 04742-001 - Tel: 5283-8330 / 5524-3032 / 5686-1613",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "24/12/2026 19:01",
+      "lastInfo": "25/12/2026 19:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     }
