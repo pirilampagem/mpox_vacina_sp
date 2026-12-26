@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-26T04:19:38.448529Z",
-  "nextSyncAt": "2026-12-26T04:39:38.448529Z",
+  "fetchedAt": "2026-12-26T04:39:41.054934Z",
+  "nextSyncAt": "2026-12-26T04:59:41.054934Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
