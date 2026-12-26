@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-26T16:01:04.963756Z",
-  "nextSyncAt": "2026-12-26T16:21:04.963756Z",
+  "fetchedAt": "2026-12-26T16:21:07.388876Z",
+  "nextSyncAt": "2026-12-26T16:41:07.388876Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -42,9 +42,9 @@
       "coordenadoria": "Leste",
       "distrito": "Penha",
       "endereco": "Praça Nossa Sra. da Penha, 55 - Penha de França - CEP: 03632-010 - Tel: 2097-6826",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "26/12/2026 07:05",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "26/12/2026 13:03",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
