@@ -1,12 +1,13 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-27T14:03:53.616739Z",
-  "nextSyncAt": "2026-12-27T14:23:53.616739Z",
+  "fetchedAt": "2026-12-27T14:23:56.370866Z",
+  "nextSyncAt": "2026-12-27T14:43:56.370866Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
-    "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA"
+    "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+    "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA"
   ],
   "units": [
     {
