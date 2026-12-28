@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T14:52:04.418092Z",
-  "nextSyncAt": "2026-12-28T15:12:04.418092Z",
+  "fetchedAt": "2026-12-28T15:12:06.566105Z",
+  "nextSyncAt": "2026-12-28T15:32:06.566105Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -17,9 +17,9 @@
       "coordenadoria": "Centro",
       "distrito": "Santa Cecília",
       "endereco": "Alameda Cleveland, 374",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "28/12/2026 10:40",
+      "indiceFilaKey": "sem_fila",
+      "indiceFilaLabel": "Sem fila",
+      "lastInfo": "28/12/2026 12:04",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -32,9 +32,9 @@
       "endereco": "R. MEDIO IGUACU, 86 - CIDADE LIDER - CEP 08285130 - Tel: 2748-0255 / 5237-8892",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 11:33",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "lastInfo": "28/12/2026 12:07",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel"
     },
     {
       "id": "leste__penha__hospital-dia-penha-hatiro-shimomoto",
@@ -56,9 +56,9 @@
       "coordenadoria": "Leste",
       "distrito": "Ponte Rasa",
       "endereco": "R. PEIXOTO, 100 - PONTE RASA - CEP 03627010 - Tel: 5237-8933 / 5237-8939",
-      "indiceFilaKey": "pequena",
-      "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 11:36",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "28/12/2026 11:54",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -97,9 +97,9 @@
       "endereco": "Rua Itamumbuca, 28 - Parque da Vila Prudente",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 07:12",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "lastInfo": "28/12/2026 12:00",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel"
     },
     {
       "id": "norte__freguesia-do-o__sae-ist-aids-nossa-senhora-do-o",
@@ -136,7 +136,7 @@
       "endereco": "R. Tomé de Souza, 30 - Lapa    Tel: 5237-5678",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 10:37",
+      "lastInfo": "28/12/2026 11:55",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -149,7 +149,7 @@
       "endereco": "R. BERNARDO GUERTZENSTEIN, 45 - RIO PEQUENO - CEP: 05381-020 - Tel: (11) 5239-0225",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "28/12/2026 07:07",
+      "lastInfo": "28/12/2026 12:07",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -160,11 +160,11 @@
       "coordenadoria": "Sul",
       "distrito": "Campo Limpo",
       "endereco": "RUA VITORIO EMANUELE ROSSI, 97 - JARDIM BOM REFUGIO",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 06:18",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "28/12/2026 11:59",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel"
     },
     {
       "id": "sul__cidade-dutra__sae-ist-aids-cidade-dutra",
@@ -188,9 +188,9 @@
       "endereco": "Rua Gonçalves ledo,606 Telefone:  5237-8860",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 07:46",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "lastInfo": "28/12/2026 12:01",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel"
     },
     {
       "id": "sul__jabaquara__sae-ist-aids-jabaquara",
@@ -214,7 +214,7 @@
       "endereco": "RUA DEOCLECIANO OLIVEIRA FILHO, 632 - PARQUE SANTO ANTONIO - Tel. 5108-7326",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 10:56",
+      "lastInfo": "28/12/2026 11:58",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel"
     },
