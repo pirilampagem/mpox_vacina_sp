@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T14:32:02.200003Z",
-  "nextSyncAt": "2026-12-28T14:52:02.200003Z",
+  "fetchedAt": "2026-12-28T14:52:04.418092Z",
+  "nextSyncAt": "2026-12-28T15:12:04.418092Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -32,7 +32,7 @@
       "endereco": "R. MEDIO IGUACU, 86 - CIDADE LIDER - CEP 08285130 - Tel: 2748-0255 / 5237-8892",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 06:40",
+      "lastInfo": "28/12/2026 11:33",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -56,9 +56,9 @@
       "coordenadoria": "Leste",
       "distrito": "Ponte Rasa",
       "endereco": "R. PEIXOTO, 100 - PONTE RASA - CEP 03627010 - Tel: 5237-8933 / 5237-8939",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "28/12/2026 10:47",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "28/12/2026 11:36",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -69,9 +69,9 @@
       "coordenadoria": "Leste",
       "distrito": "São Mateus",
       "endereco": "AV. MATEO BEI, 838 - SÃO MATEUS - CEP 03943000 - Tel: (11)5237-8915",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 07:15",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "28/12/2026 11:48",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
