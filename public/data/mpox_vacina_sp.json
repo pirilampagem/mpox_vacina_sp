@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T10:51:38.611607Z",
-  "nextSyncAt": "2026-12-28T11:11:38.611607Z",
+  "fetchedAt": "2026-12-28T11:11:40.785771Z",
+  "nextSyncAt": "2026-12-28T11:31:40.785771Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -123,9 +123,9 @@
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
       "indiceFilaKey": "grande",
       "indiceFilaLabel": "Fila grande",
-      "lastInfo": "28/12/2026 07:03",
+      "lastInfo": "28/12/2026 07:51",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "indisponivel"
     },
     {
       "id": "oeste__lapa__sae-ist-aids-lapa-paulo-cesar-bonfim",
