@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T11:51:45.143386Z",
-  "nextSyncAt": "2026-12-28T12:11:45.143386Z",
+  "fetchedAt": "2026-12-28T12:11:47.300287Z",
+  "nextSyncAt": "2026-12-28T12:31:47.300287Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -84,8 +84,8 @@
       "endereco": "AV. ARQUITETO VILA NOVAS ARTIGAS, Nº 515 - CEP:03928-240 - Tel: 5237-5990",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 07:06",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "lastInfo": "28/12/2026 08:53",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
     {
@@ -134,9 +134,9 @@
       "coordenadoria": "Oeste",
       "distrito": "Lapa",
       "endereco": "R. Tomé de Souza, 30 - Lapa    Tel: 5237-5678",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "28/12/2026 07:06",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "28/12/2026 08:52",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
