@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T10:31:36.231225Z",
-  "nextSyncAt": "2026-12-28T10:51:36.231225Z",
+  "fetchedAt": "2026-12-28T10:51:38.611607Z",
+  "nextSyncAt": "2026-12-28T11:11:38.611607Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -186,9 +186,9 @@
       "coordenadoria": "Sul",
       "distrito": "Ipiranga",
       "endereco": "Rua Gonçalves ledo,606 Telefone:  5237-8860",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 07:01",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "28/12/2026 07:46",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -199,9 +199,9 @@
       "coordenadoria": "Sul",
       "distrito": "Jabaquara",
       "endereco": "RUA DOS COMERCIARIOS, 236",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 07:01",
+      "indiceFilaKey": "grande",
+      "indiceFilaLabel": "Fila grande",
+      "lastInfo": "28/12/2026 07:39",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
