@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T15:12:06.566105Z",
-  "nextSyncAt": "2026-12-28T15:32:06.566105Z",
+  "fetchedAt": "2026-12-28T15:26:30.711147Z",
+  "nextSyncAt": "2026-12-28T15:46:30.711147Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -21,7 +21,10 @@
       "indiceFilaLabel": "Sem fila",
       "lastInfo": "28/12/2026 12:04",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__cidade-lider__sae-ist-aids-cidade-lider-ii",
@@ -34,7 +37,10 @@
       "indiceFilaLabel": "Fila pequena",
       "lastInfo": "28/12/2026 12:07",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "leste__penha__hospital-dia-penha-hatiro-shimomoto",
@@ -45,9 +51,12 @@
       "endereco": "Praça Nossa Sra. da Penha, 55 - Penha de França - CEP: 03632-010 - Tel: 2097-6826",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 07:03",
+      "lastInfo": "28/12/2026 12:16",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__ponte-rasa__sae-ist-aids-fidelis-ribeiro",
@@ -60,7 +69,10 @@
       "indiceFilaLabel": "Fila média",
       "lastInfo": "28/12/2026 11:54",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__sao-mateus__sae-ist-aids-sao-mateus",
@@ -73,7 +85,10 @@
       "indiceFilaLabel": "Fila pequena",
       "lastInfo": "28/12/2026 11:48",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__sapopemba__sae-ist-aids-herbert-de-souza-betinho",
@@ -86,7 +101,10 @@
       "indiceFilaLabel": "Fila pequena",
       "lastInfo": "28/12/2026 10:57",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "leste__vila-prudente__sae-ist-aids-vila-prudente",
@@ -99,7 +117,10 @@
       "indiceFilaLabel": "Fila pequena",
       "lastInfo": "28/12/2026 12:00",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "norte__freguesia-do-o__sae-ist-aids-nossa-senhora-do-o",
@@ -110,9 +131,12 @@
       "endereco": "AVENIDA ITABERABA N.° 1377, FREGUESIA DO Ó. SÃO PAULO, SP -  Tel: 3975-9473",
       "indiceFilaKey": "grande",
       "indiceFilaLabel": "Fila grande",
-      "lastInfo": "28/12/2026 07:12",
+      "lastInfo": "28/12/2026 12:13",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "norte__santana__sae-ist-aids-santana-marcos-lutemberg",
@@ -125,7 +149,10 @@
       "indiceFilaLabel": "Fila grande",
       "lastInfo": "28/12/2026 08:20",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "oeste__lapa__sae-ist-aids-lapa-paulo-cesar-bonfim",
@@ -138,7 +165,10 @@
       "indiceFilaLabel": "Fila pequena",
       "lastInfo": "28/12/2026 11:55",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "oeste__rio-pequeno__sae-ist-aids-butanta",
@@ -151,7 +181,10 @@
       "indiceFilaLabel": "Fila média",
       "lastInfo": "28/12/2026 12:07",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "sul__campo-limpo__sae-ist-aids-jardim-mitsutani",
@@ -164,7 +197,10 @@
       "indiceFilaLabel": "Fila média",
       "lastInfo": "28/12/2026 11:59",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__cidade-dutra__sae-ist-aids-cidade-dutra",
@@ -173,11 +209,14 @@
       "coordenadoria": "Sul",
       "distrito": "Cidade Dutra",
       "endereco": "RUA CRISTINA VASCONCELOS CECCATO, 109 - CIDADE DUTRA",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "28/12/2026 07:09",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "indiceFilaKey": "grande",
+      "indiceFilaLabel": "Fila grande",
+      "lastInfo": "28/12/2026 12:21",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__ipiranga__sae-ist-aids-ipiranga-jose-f-araujo",
@@ -190,7 +229,10 @@
       "indiceFilaLabel": "Fila pequena",
       "lastInfo": "28/12/2026 12:01",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__jabaquara__sae-ist-aids-jabaquara",
@@ -203,7 +245,10 @@
       "indiceFilaLabel": "Fila grande",
       "lastInfo": "28/12/2026 07:39",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "sul__jardim-sao-luis__sae-ist-aids-m-boi-mirim",
@@ -216,7 +261,10 @@
       "indiceFilaLabel": "Sem fila",
       "lastInfo": "28/12/2026 11:58",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__santo-amaro__sae-ist-aids-santo-amaro-dra-denize-dornelas-de-oliveira",
@@ -229,7 +277,10 @@
       "indiceFilaLabel": "Fila média",
       "lastInfo": "28/12/2026 11:04",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "disponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     }
   ]
 }
