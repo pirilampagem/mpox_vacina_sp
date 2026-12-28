@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T15:32:15.590244Z",
-  "nextSyncAt": "2026-12-28T15:52:15.590244Z",
+  "fetchedAt": "2026-12-28T15:52:17.816478Z",
+  "nextSyncAt": "2026-12-28T16:12:17.816478Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -145,9 +145,9 @@
       "coordenadoria": "Norte",
       "distrito": "Santana",
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "28/12/2026 08:20",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "28/12/2026 12:45",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel",
       "dose1Status": "indisponivel",
