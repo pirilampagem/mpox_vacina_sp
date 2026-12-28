@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T13:31:55.680908Z",
-  "nextSyncAt": "2026-12-28T13:51:55.680908Z",
+  "fetchedAt": "2026-12-28T13:51:57.649853Z",
+  "nextSyncAt": "2026-12-28T14:11:57.649853Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -17,9 +17,9 @@
       "coordenadoria": "Centro",
       "distrito": "Santa Cecília",
       "endereco": "Alameda Cleveland, 374",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "28/12/2026 07:01",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "28/12/2026 10:40",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
@@ -56,11 +56,11 @@
       "coordenadoria": "Leste",
       "distrito": "Ponte Rasa",
       "endereco": "R. PEIXOTO, 100 - PONTE RASA - CEP 03627010 - Tel: 5237-8933 / 5237-8939",
-      "indiceFilaKey": "pequena",
-      "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 07:13",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "28/12/2026 10:47",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel"
+      "disponibilidade": "indisponivel"
     },
     {
       "id": "leste__sao-mateus__sae-ist-aids-sao-mateus",
@@ -136,7 +136,7 @@
       "endereco": "R. Tomé de Souza, 30 - Lapa    Tel: 5237-5678",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "28/12/2026 08:52",
+      "lastInfo": "28/12/2026 10:37",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
