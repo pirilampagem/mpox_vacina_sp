@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T20:32:51.793394Z",
-  "nextSyncAt": "2026-12-28T20:52:51.793394Z",
+  "fetchedAt": "2026-12-28T20:52:54.451264Z",
+  "nextSyncAt": "2026-12-28T21:12:54.451264Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -273,14 +273,14 @@
       "coordenadoria": "Sul",
       "distrito": "Santo Amaro",
       "endereco": "RUA PADRE JOSÉ DE ANCHIETA, 640 - SANTO AMARO - CEP: 04742-001 - Tel: 5283-8330 / 5524-3032 / 5686-1613",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "28/12/2026 15:16",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel",
+      "indiceFilaKey": "aguardando",
+      "indiceFilaLabel": "Aguardando atualização",
+      "lastInfo": "28/12/2026 17:45",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "indisponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     }
   ]
 }
