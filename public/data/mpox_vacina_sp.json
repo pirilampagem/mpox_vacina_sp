@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T17:52:31.824594Z",
-  "nextSyncAt": "2026-12-28T18:12:31.824594Z",
+  "fetchedAt": "2026-12-28T18:12:34.113107Z",
+  "nextSyncAt": "2026-12-28T18:32:34.113107Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -147,12 +147,12 @@
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "28/12/2026 13:53",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel",
+      "lastInfo": "28/12/2026 14:58",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "indisponivel",
-      "doseSummary": "nenhuma"
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "oeste__lapa__sae-ist-aids-lapa-paulo-cesar-bonfim",
