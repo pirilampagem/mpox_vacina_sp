@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-28T09:11:27.344055Z",
-  "nextSyncAt": "2026-12-28T09:31:27.344055Z",
+  "fetchedAt": "2026-12-28T09:31:29.635131Z",
+  "nextSyncAt": "2026-12-28T09:51:29.635131Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -160,9 +160,9 @@
       "coordenadoria": "Sul",
       "distrito": "Campo Limpo",
       "endereco": "RUA VITORIO EMANUELE ROSSI, 97 - JARDIM BOM REFUGIO",
-      "indiceFilaKey": "aguardando",
-      "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "27/12/2026 19:01",
+      "indiceFilaKey": "sem_fila",
+      "indiceFilaLabel": "Sem fila",
+      "lastInfo": "28/12/2026 06:18",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel"
     },
