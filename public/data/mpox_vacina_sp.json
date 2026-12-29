@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-29T17:56:19.321118Z",
-  "nextSyncAt": "2026-12-29T18:16:19.321118Z",
+  "fetchedAt": "2026-12-29T18:16:22.692468Z",
+  "nextSyncAt": "2026-12-29T18:36:22.692468Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -19,7 +19,7 @@
       "endereco": "Alameda Cleveland, 374",
       "indiceFilaKey": "grande",
       "indiceFilaLabel": "Fila grande",
-      "lastInfo": "29/12/2026 09:03",
+      "lastInfo": "29/12/2026 14:59",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
@@ -275,7 +275,7 @@
       "endereco": "RUA PADRE JOSÉ DE ANCHIETA, 640 - SANTO AMARO - CEP: 04742-001 - Tel: 5283-8330 / 5524-3032 / 5686-1613",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "29/12/2026 13:06",
+      "lastInfo": "29/12/2026 15:08",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
