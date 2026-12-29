@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-29T14:35:41.300691Z",
-  "nextSyncAt": "2026-12-29T14:55:41.300691Z",
+  "fetchedAt": "2026-12-29T14:55:44.534104Z",
+  "nextSyncAt": "2026-12-29T15:15:44.534104Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -33,9 +33,9 @@
       "coordenadoria": "Leste",
       "distrito": "Cidade Líder",
       "endereco": "R. MEDIO IGUACU, 86 - CIDADE LIDER - CEP 08285130 - Tel: 2748-0255 / 5237-8892",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "29/12/2026 06:38",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "29/12/2026 11:36",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
