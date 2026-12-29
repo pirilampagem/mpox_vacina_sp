@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-29T10:35:01.567566Z",
-  "nextSyncAt": "2026-12-29T10:55:01.567566Z",
+  "fetchedAt": "2026-12-29T10:55:05.135279Z",
+  "nextSyncAt": "2026-12-29T11:15:05.135279Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -161,9 +161,9 @@
       "coordenadoria": "Oeste",
       "distrito": "Lapa",
       "endereco": "R. Tomé de Souza, 30 - Lapa    Tel: 5237-5678",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "29/12/2026 07:11",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "29/12/2026 07:50",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel",
       "dose1Status": "indisponivel",
