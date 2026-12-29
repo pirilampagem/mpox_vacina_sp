@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-29T10:14:57.576857Z",
-  "nextSyncAt": "2026-12-29T10:34:57.576857Z",
+  "fetchedAt": "2026-12-29T10:35:01.567566Z",
+  "nextSyncAt": "2026-12-29T10:55:01.567566Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -225,9 +225,9 @@
       "coordenadoria": "Sul",
       "distrito": "Ipiranga",
       "endereco": "Rua Gonçalves ledo,606 Telefone:  5237-8860",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "29/12/2026 07:01",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "29/12/2026 07:16",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
