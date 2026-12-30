@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T19:00:46.802739Z",
-  "nextSyncAt": "2026-12-30T19:20:46.802739Z",
+  "fetchedAt": "2026-12-30T19:20:49.346566Z",
+  "nextSyncAt": "2026-12-30T19:40:49.346566Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -19,7 +19,7 @@
       "endereco": "Alameda Cleveland, 374",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 14:35",
+      "lastInfo": "30/12/2026 16:01",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
