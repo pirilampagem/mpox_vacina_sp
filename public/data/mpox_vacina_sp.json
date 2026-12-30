@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T12:19:40.132624Z",
-  "nextSyncAt": "2026-12-30T12:39:40.132624Z",
+  "fetchedAt": "2026-12-30T12:39:42.998607Z",
+  "nextSyncAt": "2026-12-30T12:59:42.998607Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -17,9 +17,9 @@
       "coordenadoria": "Centro",
       "distrito": "Santa Cecília",
       "endereco": "Alameda Cleveland, 374",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "30/12/2026 07:02",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "30/12/2026 09:25",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
