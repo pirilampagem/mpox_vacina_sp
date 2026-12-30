@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T16:00:16.893035Z",
-  "nextSyncAt": "2026-12-30T16:20:16.893035Z",
+  "fetchedAt": "2026-12-30T16:20:20.099384Z",
+  "nextSyncAt": "2026-12-30T16:40:20.099384Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -99,12 +99,12 @@
       "endereco": "AV. ARQUITETO VILA NOVAS ARTIGAS, Nº 515 - CEP:03928-240 - Tel: 5237-5990",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "30/12/2026 11:40",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
-      "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "lastInfo": "30/12/2026 13:00",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "indisponivel",
+      "dose1Status": "nao_informado",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__vila-prudente__sae-ist-aids-vila-prudente",
@@ -179,7 +179,7 @@
       "endereco": "R. BERNARDO GUERTZENSTEIN, 45 - RIO PEQUENO - CEP: 05381-020 - Tel: (11) 5239-0225",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 12:59",
+      "lastInfo": "30/12/2026 13:01",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "disponivel",
@@ -195,12 +195,12 @@
       "endereco": "RUA VITORIO EMANUELE ROSSI, 97 - JARDIM BOM REFUGIO",
       "indiceFilaKey": "grande",
       "indiceFilaLabel": "Fila grande",
-      "lastInfo": "30/12/2026 11:59",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 13:18",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__cidade-dutra__sae-ist-aids-cidade-dutra",
@@ -273,9 +273,9 @@
       "coordenadoria": "Sul",
       "distrito": "Santo Amaro",
       "endereco": "RUA PADRE JOSÉ DE ANCHIETA, 640 - SANTO AMARO - CEP: 04742-001 - Tel: 5283-8330 / 5524-3032 / 5686-1613",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 12:01",
+      "indiceFilaKey": "grande",
+      "indiceFilaLabel": "Fila grande",
+      "lastInfo": "30/12/2026 13:05",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
