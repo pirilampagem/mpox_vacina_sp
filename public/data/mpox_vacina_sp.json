@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T14:19:59.948408Z",
-  "nextSyncAt": "2026-12-30T14:39:59.948408Z",
+  "fetchedAt": "2026-12-30T14:40:03.253399Z",
+  "nextSyncAt": "2026-12-30T15:00:03.253399Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -35,12 +35,12 @@
       "endereco": "R. MEDIO IGUACU, 86 - CIDADE LIDER - CEP 08285130 - Tel: 2748-0255 / 5237-8892",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "30/12/2026 10:18",
+      "lastInfo": "30/12/2026 11:35",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
-      "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "disponibilidade": "indisponivel",
+      "dose1Status": "indisponivel",
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__penha__hospital-dia-penha-hatiro-shimomoto",
@@ -67,12 +67,12 @@
       "endereco": "R. PEIXOTO, 100 - PONTE RASA - CEP 03627010 - Tel: 5237-8933 / 5237-8939",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 07:10",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel",
+      "lastInfo": "30/12/2026 11:20",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "indisponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "leste__sao-mateus__sae-ist-aids-sao-mateus",
