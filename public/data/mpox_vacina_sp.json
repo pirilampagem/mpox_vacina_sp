@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T17:00:26.700389Z",
-  "nextSyncAt": "2026-12-30T17:20:26.700389Z",
+  "fetchedAt": "2026-12-30T17:20:31.093916Z",
+  "nextSyncAt": "2026-12-30T17:40:31.093916Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -19,12 +19,12 @@
       "endereco": "Alameda Cleveland, 374",
       "indiceFilaKey": "grande",
       "indiceFilaLabel": "Fila grande",
-      "lastInfo": "30/12/2026 13:38",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 14:00",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     },
     {
       "id": "leste__cidade-lider__sae-ist-aids-cidade-lider-ii",
@@ -99,10 +99,10 @@
       "endereco": "AV. ARQUITETO VILA NOVAS ARTIGAS, Nº 515 - CEP:03928-240 - Tel: 5237-5990",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "30/12/2026 13:00",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 14:09",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "indisponivel",
-      "dose1Status": "nao_informado",
+      "dose1Status": "indisponivel",
       "dose2Status": "indisponivel",
       "doseSummary": "nenhuma"
     },
@@ -177,14 +177,14 @@
       "coordenadoria": "Oeste",
       "distrito": "Rio Pequeno",
       "endereco": "R. BERNARDO GUERTZENSTEIN, 45 - RIO PEQUENO - CEP: 05381-020 - Tel: (11) 5239-0225",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 13:01",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "grande",
+      "indiceFilaLabel": "Fila grande",
+      "lastInfo": "30/12/2026 14:16",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__campo-limpo__sae-ist-aids-jardim-mitsutani",
@@ -257,14 +257,14 @@
       "coordenadoria": "Sul",
       "distrito": "Jardim São Luis",
       "endereco": "RUA DEOCLECIANO OLIVEIRA FILHO, 632 - PARQUE SANTO ANTONIO - Tel. 5108-7326",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "30/12/2026 12:15",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "30/12/2026 14:13",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "sul__santo-amaro__sae-ist-aids-santo-amaro-dra-denize-dornelas-de-oliveira",
