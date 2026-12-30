@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T16:20:20.099384Z",
-  "nextSyncAt": "2026-12-30T16:40:20.099384Z",
+  "fetchedAt": "2026-12-30T16:40:22.980059Z",
+  "nextSyncAt": "2026-12-30T17:00:22.980059Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -17,14 +17,14 @@
       "coordenadoria": "Centro",
       "distrito": "Santa Cecília",
       "endereco": "Alameda Cleveland, 374",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 11:42",
+      "indiceFilaKey": "grande",
+      "indiceFilaLabel": "Fila grande",
+      "lastInfo": "30/12/2026 13:38",
       "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel",
-      "dose1Status": "indisponivel",
-      "dose2Status": "indisponivel",
-      "doseSummary": "nenhuma"
+      "disponibilidade": "disponivel",
+      "dose1Status": "disponivel",
+      "dose2Status": "disponivel",
+      "doseSummary": "ambas"
     },
     {
       "id": "leste__cidade-lider__sae-ist-aids-cidade-lider-ii",
@@ -83,12 +83,12 @@
       "endereco": "AV. MATEO BEI, 838 - SÃO MATEUS - CEP 03943000 - Tel: (11)5237-8915",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 12:50",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 13:38",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     },
     {
       "id": "leste__sapopemba__sae-ist-aids-herbert-de-souza-betinho",
@@ -145,14 +145,14 @@
       "coordenadoria": "Norte",
       "distrito": "Santana",
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 11:08",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "grande",
+      "indiceFilaLabel": "Fila grande",
+      "lastInfo": "30/12/2026 13:26",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     },
     {
       "id": "oeste__lapa__sae-ist-aids-lapa-paulo-cesar-bonfim",
