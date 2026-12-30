@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T17:40:34.917050Z",
-  "nextSyncAt": "2026-12-30T18:00:34.917050Z",
+  "fetchedAt": "2026-12-30T18:00:37.385006Z",
+  "nextSyncAt": "2026-12-30T18:20:37.385006Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -129,14 +129,14 @@
       "coordenadoria": "Norte",
       "distrito": "Freguesia do Ó",
       "endereco": "AVENIDA ITABERABA N.° 1377, FREGUESIA DO Ó. SÃO PAULO, SP -  Tel: 3975-9473",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "30/12/2026 12:27",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "30/12/2026 14:42",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     },
     {
       "id": "norte__santana__sae-ist-aids-santana-marcos-lutemberg",
@@ -211,12 +211,12 @@
       "endereco": "RUA CRISTINA VASCONCELOS CECCATO, 109 - CIDADE DUTRA",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 12:01",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 14:40",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "sul__ipiranga__sae-ist-aids-ipiranga-jose-f-araujo",
