@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T12:59:46.103931Z",
-  "nextSyncAt": "2026-12-30T13:19:46.103931Z",
+  "fetchedAt": "2026-12-30T13:19:49.903890Z",
+  "nextSyncAt": "2026-12-30T13:39:49.903890Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -35,12 +35,12 @@
       "endereco": "R. MEDIO IGUACU, 86 - CIDADE LIDER - CEP 08285130 - Tel: 2748-0255 / 5237-8892",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "30/12/2026 06:33",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 10:18",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "leste__penha__hospital-dia-penha-hatiro-shimomoto",
