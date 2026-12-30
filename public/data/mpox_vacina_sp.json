@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T21:01:04.028048Z",
-  "nextSyncAt": "2026-12-30T21:21:04.028048Z",
+  "fetchedAt": "2026-12-30T21:21:07.593520Z",
+  "nextSyncAt": "2026-12-30T21:41:07.593520Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -161,14 +161,14 @@
       "coordenadoria": "Oeste",
       "distrito": "Lapa",
       "endereco": "R. Tomé de Souza, 30 - Lapa    Tel: 5237-5678",
-      "indiceFilaKey": "pequena",
-      "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "30/12/2026 11:58",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "30/12/2026 18:05",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "oeste__rio-pequeno__sae-ist-aids-butanta",
@@ -273,14 +273,14 @@
       "coordenadoria": "Sul",
       "distrito": "Santo Amaro",
       "endereco": "RUA PADRE JOSÉ DE ANCHIETA, 640 - SANTO AMARO - CEP: 04742-001 - Tel: 5283-8330 / 5524-3032 / 5686-1613",
-      "indiceFilaKey": "pequena",
-      "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "30/12/2026 17:19",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel",
+      "indiceFilaKey": "aguardando",
+      "indiceFilaLabel": "Aguardando atualização",
+      "lastInfo": "30/12/2026 18:02",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "indisponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     }
   ]
 }
