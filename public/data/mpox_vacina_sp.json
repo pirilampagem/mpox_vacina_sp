@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T13:59:56.136175Z",
-  "nextSyncAt": "2026-12-30T14:19:56.136175Z",
+  "fetchedAt": "2026-12-30T14:19:59.948408Z",
+  "nextSyncAt": "2026-12-30T14:39:59.948408Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -81,14 +81,14 @@
       "coordenadoria": "Leste",
       "distrito": "São Mateus",
       "endereco": "AV. MATEO BEI, 838 - SÃO MATEUS - CEP 03943000 - Tel: (11)5237-8915",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "30/12/2026 07:13",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "30/12/2026 11:19",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "leste__sapopemba__sae-ist-aids-herbert-de-souza-betinho",
@@ -145,14 +145,14 @@
       "coordenadoria": "Norte",
       "distrito": "Santana",
       "endereco": "R. DR. Luiz Lustosa da Silva, 339 - CEP 2406040 - Tel 2950-9217",
-      "indiceFilaKey": "pequena",
-      "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "30/12/2026 07:19",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "30/12/2026 11:08",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "oeste__lapa__sae-ist-aids-lapa-paulo-cesar-bonfim",
@@ -193,14 +193,14 @@
       "coordenadoria": "Sul",
       "distrito": "Campo Limpo",
       "endereco": "RUA VITORIO EMANUELE ROSSI, 97 - JARDIM BOM REFUGIO",
-      "indiceFilaKey": "sem_fila",
-      "indiceFilaLabel": "Sem fila",
-      "lastInfo": "30/12/2026 06:18",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "30/12/2026 11:02",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "sul__cidade-dutra__sae-ist-aids-cidade-dutra",
