@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T11:59:36.425318Z",
-  "nextSyncAt": "2026-12-30T12:19:36.425318Z",
+  "fetchedAt": "2026-12-30T12:19:40.132624Z",
+  "nextSyncAt": "2026-12-30T12:39:40.132624Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -179,12 +179,12 @@
       "endereco": "R. BERNARDO GUERTZENSTEIN, 45 - RIO PEQUENO - CEP: 05381-020 - Tel: (11) 5239-0225",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 07:58",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel",
+      "lastInfo": "30/12/2026 09:04",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "indisponivel",
-      "doseSummary": "nenhuma"
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "sul__campo-limpo__sae-ist-aids-jardim-mitsutani",
