@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-30T15:00:07.191099Z",
-  "nextSyncAt": "2026-12-30T15:20:07.191099Z",
+  "fetchedAt": "2026-12-30T15:20:09.967804Z",
+  "nextSyncAt": "2026-12-30T15:40:09.967804Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -115,7 +115,7 @@
       "endereco": "Rua Itamumbuca, 28 - Parque da Vila Prudente",
       "indiceFilaKey": "pequena",
       "indiceFilaLabel": "Fila pequena",
-      "lastInfo": "30/12/2026 06:59",
+      "lastInfo": "30/12/2026 12:00",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
@@ -177,14 +177,14 @@
       "coordenadoria": "Oeste",
       "distrito": "Rio Pequeno",
       "endereco": "R. BERNARDO GUERTZENSTEIN, 45 - RIO PEQUENO - CEP: 05381-020 - Tel: (11) 5239-0225",
-      "indiceFilaKey": "media",
-      "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 09:04",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "disponivel",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "30/12/2026 12:12",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "indisponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "dose2Status": "indisponivel",
+      "doseSummary": "nenhuma"
     },
     {
       "id": "sul__campo-limpo__sae-ist-aids-jardim-mitsutani",
@@ -209,9 +209,9 @@
       "coordenadoria": "Sul",
       "distrito": "Cidade Dutra",
       "endereco": "RUA CRISTINA VASCONCELOS CECCATO, 109 - CIDADE DUTRA",
-      "indiceFilaKey": "grande",
-      "indiceFilaLabel": "Fila grande",
-      "lastInfo": "30/12/2026 07:08",
+      "indiceFilaKey": "media",
+      "indiceFilaLabel": "Fila média",
+      "lastInfo": "30/12/2026 12:01",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
@@ -259,7 +259,7 @@
       "endereco": "RUA DEOCLECIANO OLIVEIRA FILHO, 632 - PARQUE SANTO ANTONIO - Tel. 5108-7326",
       "indiceFilaKey": "sem_fila",
       "indiceFilaLabel": "Sem fila",
-      "lastInfo": "30/12/2026 06:59",
+      "lastInfo": "30/12/2026 12:15",
       "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
@@ -275,12 +275,12 @@
       "endereco": "RUA PADRE JOSÉ DE ANCHIETA, 640 - SANTO AMARO - CEP: 04742-001 - Tel: 5283-8330 / 5524-3032 / 5686-1613",
       "indiceFilaKey": "media",
       "indiceFilaLabel": "Fila média",
-      "lastInfo": "30/12/2026 10:46",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
+      "lastInfo": "30/12/2026 12:01",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "disponivel",
+      "dose1Status": "indisponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "ambas"
+      "doseSummary": "dose2"
     }
   ]
 }
