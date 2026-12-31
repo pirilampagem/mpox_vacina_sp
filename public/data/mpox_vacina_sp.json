@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-31T10:03:30.621968Z",
-  "nextSyncAt": "2026-12-31T10:23:30.621968Z",
+  "fetchedAt": "2026-12-31T10:23:33.477155Z",
+  "nextSyncAt": "2026-12-31T10:43:33.477155Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -49,14 +49,14 @@
       "coordenadoria": "Leste",
       "distrito": "Penha",
       "endereco": "Praça Nossa Sra. da Penha, 55 - Penha de França - CEP: 03632-010 - Tel: 2097-6826",
-      "indiceFilaKey": "aguardando",
-      "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "30/12/2026 19:01",
-      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
-      "disponibilidade": "indisponivel",
+      "indiceFilaKey": "pequena",
+      "indiceFilaLabel": "Fila pequena",
+      "lastInfo": "31/12/2026 07:04",
+      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "disponibilidade": "disponivel",
       "dose1Status": "indisponivel",
-      "dose2Status": "indisponivel",
-      "doseSummary": "nenhuma"
+      "dose2Status": "disponivel",
+      "doseSummary": "dose2"
     },
     {
       "id": "leste__ponte-rasa__sae-ist-aids-fidelis-ribeiro",
