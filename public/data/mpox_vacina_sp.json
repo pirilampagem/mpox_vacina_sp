@@ -1,8 +1,8 @@
 {
   "source": "server",
   "sourceUrl": "https://deolhonafila.prefeitura.sp.gov.br/",
-  "fetchedAt": "2026-12-31T08:23:12.450780Z",
-  "nextSyncAt": "2026-12-31T08:43:12.450780Z",
+  "fetchedAt": "2026-12-31T08:43:15.712200Z",
+  "nextSyncAt": "2026-12-31T09:03:15.712200Z",
   "syncIntervalMinutes": 20,
   "totalUnitsScanned": 504,
   "mpoxVaccineNames": [
@@ -211,12 +211,12 @@
       "endereco": "RUA CRISTINA VASCONCELOS CECCATO, 109 - CIDADE DUTRA",
       "indiceFilaKey": "aguardando",
       "indiceFilaLabel": "Aguardando atualização",
-      "lastInfo": "30/12/2026 19:01",
-      "mpoxVacinaNome": "MPOX - 2ª DOSE - SERIVIÇOS DE REFERÊNCIA",
+      "lastInfo": "31/12/2026 05:24",
+      "mpoxVacinaNome": "MPOX - 1ª DOSE - SERVIÇOS DE REFERÊNCIA",
       "disponibilidade": "disponivel",
-      "dose1Status": "indisponivel",
+      "dose1Status": "disponivel",
       "dose2Status": "disponivel",
-      "doseSummary": "dose2"
+      "doseSummary": "ambas"
     },
     {
       "id": "sul__ipiranga__sae-ist-aids-ipiranga-jose-f-araujo",
